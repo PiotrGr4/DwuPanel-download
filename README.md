@@ -50,7 +50,7 @@ The program is not digitally signed, so Windows may show a warning on first star
 
 The program collects no data and has no ads or statistics. It asks GitHub about new versions only on request or, with your consent, once a day at startup.
 
-DwuPanel is free. You can support its development with a voluntary donation; the account number is in the program, under the heart next to the Help menu.
+DwuPanel is free. You can support its development with a voluntary donation through [PayPal](https://paypal.me/DwuPanel); the program also shows it under the heart next to the Help menu.
 
 Please report bugs and ideas in [Issues](../../issues).
 
