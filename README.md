@@ -14,7 +14,7 @@ DwuPanel shows two folders side by side and lets you handle files from the keybo
 - Disk space analysis: largest folders and files, treemap, file types and age, HTML and CSV reports.
 - File comparison, folder comparison and synchronization.
 - Viewer for text, data and images (F3).
-- Archives: create ZIP, 7z and TAR; open RAR, CAB, ISO and LHA. Includes its own RAI compressor for files and whole folders.
+- Archives: create ZIP, 7z and TAR; open RAR, CAB, ISO and LHA. Includes its own RAI compressor for files and whole folders, with passwords, split archives and optional commands in the Windows Explorer menu.
 - FTP and FTPS client.
 - 64-bit Total Commander plugins: WCX, WDX, WLX and WFX.
 - User commands, shortcuts and button bars.
