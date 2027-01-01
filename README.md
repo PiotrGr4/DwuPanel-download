@@ -19,6 +19,7 @@ DwuPanel shows two folders side by side and lets you handle files from the keybo
 - 64-bit Total Commander plugins: WCX, WDX, WLX and WFX.
 - User commands, shortcuts and button bars.
 - Light and dark appearance.
+- Optional Emailok and RAI icons next to the Help menu: a short description of each program and a button that opens its download page.
 - 19 interface languages, selectable on the welcome screen and in settings. The built-in help (F1) is in Polish.
 - Self-update: the program tells you about a new version and what has changed, and installs it when you agree.
 
