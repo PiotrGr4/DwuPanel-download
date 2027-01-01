@@ -14,13 +14,13 @@ DwuPanel shows two folders side by side and lets you handle files from the keybo
 - Disk space analysis: largest folders and files, treemap, file types and age, HTML and CSV reports.
 - File comparison, folder comparison and synchronization.
 - Viewer for text, data and images (F3).
-- Archives: create ZIP, 7z and TAR; open RAR, CAB, ISO and LHA. Includes its own RAI compressor for files and whole folders, with passwords, split archives and optional commands in the Windows Explorer menu.
+- Archives: create ZIP, 7z and TAR; open RAR, CAB, ISO and LHA. Includes its own RAI compressor for files and whole folders, with passwords, split archives and optional commands in the Windows Explorer menu. Archives open in the panel like folders, and you can copy or drag chosen files out of them.
 - FTP and FTPS client.
 - 64-bit Total Commander plugins: WCX, WDX, WLX and WFX.
 - User commands, shortcuts and button bars.
 - Light and dark appearance.
 - 19 interface languages, selectable on the welcome screen and in settings. The built-in help (F1) is in Polish.
-- Self-update: Help → Check for updates.
+- Self-update: the program tells you about a new version and what has changed, and installs it when you agree.
 
 ## Getting started
 
@@ -48,7 +48,7 @@ The program is not digitally signed, so Windows may show a warning on first star
 
 ## Privacy and support
 
-The program collects no data and has no ads or statistics. It asks GitHub about new versions only on request or, with your consent, once a day at startup.
+The program collects no data and has no ads or statistics. It asks GitHub about new versions at startup, at most once a day, and on request. You can turn the startup check off on the welcome screen or in settings. The Microsoft Store version is updated by the Store and does not ask.
 
 DwuPanel is free. You can support its development with a voluntary donation on [buycoffee.to](https://buycoffee.to/dwupanel); the program also shows it under the heart next to the Help menu.
 
